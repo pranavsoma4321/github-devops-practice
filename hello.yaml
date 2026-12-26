@@ -1,0 +1,26 @@
+# Workflow
+#should have a name 
+name: Hello
+
+#on tells when the workflows will run
+
+on:
+  workflow_dispatch:
+  #jobs
+  #should be inside the workflow
+  #jobs tells what workflows to do , there can be one or more jobs to do  jobs is and pbject so needs an intendation 
+jobs:    
+  say-hello:
+    # creates an ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    steps:
+     - name: say hello to everyone
+       run: echo "Helllo Dosto"
+
+
+
+#steps
+#should be inside the jobs
+
+#Actions
+#should be inside the steps 
